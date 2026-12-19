@@ -1,4 +1,4 @@
-Hi, I'm Feyisayo Jatto 👋
+Hi, I'm Feyisayo Morenikeji Jatto 👋
 
 Data Analyst | Excel | Power BI | SQL | MySQL
 
